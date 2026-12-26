@@ -7,7 +7,7 @@ app = Flask(__name__)
 ALTO = 14
 ANCHO = 50
 LUCES = ["#ff4d5a", "#ffd166", "#4dabf7", "#e599f7", "#63e6be"]
-MENSAJES = ["¡Feliz Navidad, Bro!", "0 bugs en producción (ojalá)", "git commit -m 'natilla y buñuelos'"]
+MENSAJES = ["¡Feliz Navidad!", "0 bugs en producción (ojalá)", "contratenme porfa :)","git commit -m 'natilla y buñuelos'"]
 
 
 def color(texto, c):
@@ -30,7 +30,7 @@ def dibujar(cuadro):
     for i in range(1, ALTO):
         hojas = "".join(adorno() for _ in range(2 * i + 1))
         lineas.append(nieve(centro - i) + hojas + nieve(centro - i))
-    for _ in range(3):
+    for _ in range(4):
         lineas.append(" " * (centro - 1) + color("|||", "#c8873c"))
     lineas.append("")
     lineas.append(MENSAJES[(cuadro // 8) % len(MENSAJES)].center(ANCHO + 1))
